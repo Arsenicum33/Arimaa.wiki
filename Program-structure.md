@@ -32,7 +32,6 @@ Player controllers
 
 Player controllers implement interface IPlayer with methods getColor(), getMovesLeft() - simple getters and startMove() is a method called at the end of players turn. Used to for example start human player's timer. Also it has endMove(), which has logic, used at the end of a turn, like stopping the timer. BasePlayer is an abstract class, that implements IPlayer and stores properties, which have both AI player and human player. Player is a class, representing a human player. Its public method move() is called by MouseActionHandler to make a move. AIPlayer moves when startMove() is called. When moving it makes a list of all possible moves and chooses one at random.
 
-![UmlNoMessaging](uploads/2b1fdbd1a2744c4fe2e45e8ebbc47dea/UmlNoMessaging.jpg)
 
 | Publisher                     | Types of published messages                 |
 |-------------------------------|---------------------------------------------|
